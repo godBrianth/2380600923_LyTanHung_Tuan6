@@ -1,0 +1,372 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Bai6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Bai6\\Bai6\\Migrations\\20260316171039_Them cac bang Identity Core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Bai6\\Migrations\\20260316171039_Them cac bang Identity Core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\migrations\\20260316162605_qlbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\migrations\\20260316162605_qlbanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\repository\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\repository\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\repository\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\repository\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\repository\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\repository\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|d:\\bai6\\bai6\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76C2A0B-E91A-4001-8B52-5303CF7AF3A5}|Bai6\\Bai6.csproj|solutionrelative:bai6\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 430,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bai6\\Views\\Product\\Create.cshtml",
+              "ToolTip": "D:\\Bai6\\Bai6\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Bai6\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T17:32:05.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Program.cs",
+              "RelativeDocumentMoniker": "Bai6\\Program.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Program.cs",
+              "RelativeToolTip": "Bai6\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAcwC4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T15:55:29.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Bai6\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "D:\\Bai6\\Bai6\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "Bai6\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T16:59:02.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "Bai6\\Views\\Product\\Details.cshtml",
+              "ToolTip": "D:\\Bai6\\Bai6\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "Bai6\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T16:56:30.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Bai6\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Bai6\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T16:28:20.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260316171039_Them cac bang Identity Core.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Migrations\\20260316171039_Them cac bang Identity Core.cs",
+              "RelativeDocumentMoniker": "Bai6\\Migrations\\20260316171039_Them cac bang Identity Core.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Migrations\\20260316171039_Them cac bang Identity Core.cs",
+              "RelativeToolTip": "Bai6\\Migrations\\20260316171039_Them cac bang Identity Core.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T17:10:39.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "Bai6\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\Bai6\\Bai6\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "Bai6\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-16T17:23:27.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Bai6\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\Bai6\\Bai6\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Bai6\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T17:24:26.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Bai6\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Bai6\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:06:24.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Bai6\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "D:\\Bai6\\Bai6\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "Bai6\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T16:53:15.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Bai6\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\Bai6\\Bai6\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Bai6\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAADwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T16:30:48.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260316162605_QLBanHang.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Migrations\\20260316162605_QLBanHang.cs",
+              "RelativeDocumentMoniker": "Bai6\\Migrations\\20260316162605_QLBanHang.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Migrations\\20260316162605_QLBanHang.cs",
+              "RelativeToolTip": "Bai6\\Migrations\\20260316162605_QLBanHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T16:26:06.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\appsettings.json",
+              "RelativeDocumentMoniker": "Bai6\\appsettings.json",
+              "ToolTip": "D:\\Bai6\\Bai6\\appsettings.json",
+              "RelativeToolTip": "Bai6\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-16T16:03:08.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Bai6\\Models\\Product.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Models\\Product.cs",
+              "RelativeToolTip": "Bai6\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T07:52:16.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EFCategoryRepository.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Repository\\EFCategoryRepository.cs",
+              "RelativeDocumentMoniker": "Bai6\\Repository\\EFCategoryRepository.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Repository\\EFCategoryRepository.cs",
+              "RelativeToolTip": "Bai6\\Repository\\EFCategoryRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T15:51:22.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Repository\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Bai6\\Repository\\ICategoryRepository.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Repository\\ICategoryRepository.cs",
+              "RelativeToolTip": "Bai6\\Repository\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T15:49:21.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EFProductRepository.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Repository\\EFProductRepository.cs",
+              "RelativeDocumentMoniker": "Bai6\\Repository\\EFProductRepository.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Repository\\EFProductRepository.cs",
+              "RelativeToolTip": "Bai6\\Repository\\EFProductRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:12:48.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Repository\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Bai6\\Repository\\IProductRepository.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Repository\\IProductRepository.cs",
+              "RelativeToolTip": "Bai6\\Repository\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:09:47.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Bai6\\Models\\Category.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Models\\Category.cs",
+              "RelativeToolTip": "Bai6\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:04:36.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "D:\\Bai6\\Bai6\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "Bai6\\Models\\ProductImage.cs",
+              "ToolTip": "D:\\Bai6\\Bai6\\Models\\ProductImage.cs",
+              "RelativeToolTip": "Bai6\\Models\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:03:02.516Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
